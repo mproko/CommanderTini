@@ -1,0 +1,6 @@
+@CommanderTini_HostAddress = http://localhost:5064
+
+GET {{CommanderTini_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
